@@ -17,3 +17,7 @@ Variables de entorno en Vercel:
 | `SHEET_SECRET` | La misma contraseña que la propiedad `SECRET` del Apps Script |
 
 La hoja se instala con `docs/apps-script-solicitudes-demo.gs` (instrucciones al principio del archivo).
+
+## Campaña Integrales
+
+Página propia en `/integrales` (`integrales/index.html`) con formulario específico. Envía `campana: "integrales"` a `/api/demo`, que lo guarda en la columna «Campaña» de la hoja «Gestionnarte · Solicitudes de demo». QR en `img/QR_gestionnarte_integrales.png` / `.svg`, apunta a `/integrales?utm_source=qr&utm_medium=impreso&utm_campaign=integrales`.

@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gestionnarte para programas Integrales</title>
+<meta name="description" content="Gestionnarte para entidades con programas integrales de inserción sociolaboral: itinerario de cada participante, documentación revisada con IA, contratos con su cómputo y auditoría del expediente. Pide una demo.">
+<meta property="og:title" content="Gestionnarte para programas Integrales">
+<meta property="og:description" content="De la acogida al contrato. Y de ahí, a la justificación. Pide una demo con tu programa.">
+<meta property="og:image" content="https://www.gestionnarte.com/img/int-panel.webp">
+<link rel="canonical" href="https://www.gestionnarte.com/integrales">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800;900&family=Fraunces:ital,opsz,wght@1,9..144,400;1,9..144,500;1,9..144,600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2214%22 fill=%22%23030D19%22/%3E%3Ctext x=%2232%22 y=%2246%22 font-family=%22Arial%22 font-weight=%22900%22 font-size=%2240%22 text-anchor=%22middle%22 fill=%22%230DAA9C%22%3En%3C/text%3E%3C/svg%3E">
+<style>
+:root{color-scheme:dark;--ink:#030D19;--deep:#06182B;--panel:#0A2136;--line:rgba(255,255,255,.10);--fg:#F4F8FB;--muted:#A3B8CC;--dim:#6F879E;--teal:#0DAA9C;--teal-2:#5EEAD4;--ora:#FDBA74;--lav:#C4B5FD;
+--sans:'Inter Tight',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;--serif:'Fraunces',Georgia,serif;--wrap:1200px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--ink);color:var(--fg);font-family:var(--sans);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{margin:0;text-wrap:balance}
+p{margin:0}
+:focus-visible{outline:2px solid var(--teal-2);outline-offset:3px;border-radius:8px}
+em{font-family:var(--serif);font-style:italic;font-weight:500;letter-spacing:-.02em}
+.wrap{max-width:var(--wrap);margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-size:15px;font-weight:600;color:var(--ora)}
+.kicker::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor;box-shadow:0 0 12px currentColor}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 26px;border-radius:999px;font:700 16px var(--sans);text-decoration:none;border:1px solid transparent;cursor:pointer}
+.btn-p{background:var(--teal);color:#fff;box-shadow:0 14px 34px rgba(13,170,156,.4)}
+.btn-p:hover{box-shadow:0 0 0 7px rgba(13,170,156,.18),0 18px 44px rgba(13,170,156,.5)}
+.btn-p:disabled{opacity:.6;cursor:wait}
+.btn-g{border-color:rgba(255,255,255,.24);color:#fff;background:rgba(255,255,255,.04)}
+.btn-g:hover{background:rgba(255,255,255,.09)}
+.logo{font-size:24px;font-weight:800;letter-spacing:-.045em;text-decoration:none}
+.logo b{color:var(--teal);font-weight:800;display:inline-block;transform:scaleX(-1)}
+.nav{position:sticky;top:0;z-index:20;background:rgba(3,13,25,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+.nav .btn{padding:11px 18px;font-size:14.5px}
+.hero{position:relative;overflow:hidden;padding:90px 0 70px;background:radial-gradient(ellipse at 20% 10%,rgba(194,65,12,.28),transparent 55%),radial-gradient(ellipse at 90% 60%,rgba(124,58,237,.2),transparent 55%)}
+.hero h1{font-size:clamp(44px,7vw,92px);font-weight:800;line-height:1;letter-spacing:-.035em;margin-top:18px;max-width:14ch}
+.hero h1 em{color:var(--ora);display:block}
+.hero .lead{font-size:clamp(17px,1.6vw,21px);color:var(--muted);max-width:58ch;margin-top:24px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.shot{border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 40px 90px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.14)}
+.shot img{width:100%;height:auto}
+.hero .shot{margin-top:60px}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:56px}
+.fact{border:1px solid var(--line);border-radius:16px;padding:20px;background:rgba(255,255,255,.03)}
+.fact b{display:block;font-size:17px}
+.fact span{display:block;color:var(--muted);font-size:15px;margin-top:6px}
+.feat{padding:90px 0;border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;align-items:center}
+.row.rev{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+.row.rev .copy{order:2}
+.copy h2{font-size:clamp(32px,4vw,52px);font-weight:800;line-height:1.05;letter-spacing:-.03em}
+.copy h2 em{color:var(--ora)}
+.copy p{color:var(--muted);margin-top:18px}
+.copy ul{margin:20px 0 0;padding:0;list-style:none;display:grid;gap:10px}
+.copy li{display:flex;gap:12px;color:var(--fg)}
+.copy li::before{content:"";flex:none;width:8px;height:8px;margin-top:9px;border-radius:50%;background:var(--teal-2)}
+.final{position:relative;padding:110px 0 100px;border-top:1px solid var(--line);background:radial-gradient(ellipse at 70% 0%,rgba(13,170,156,.28),transparent 60%)}
+.final h2{font-size:clamp(44px,7vw,96px);font-weight:900;line-height:.98;letter-spacing:-.04em}
+.final h2 em{display:block;color:var(--teal-2)}
+.final .lead{color:var(--muted);max-width:58ch;margin-top:20px;font-size:18px}
+.form{position:relative;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:44px;max-width:820px}
+.form label{display:flex;flex-direction:column;gap:6px;font-size:14px;color:var(--muted)}
+.form label.full{grid-column:1/-1}
+.form .consent span{display:flex;gap:12px;align-items:flex-start;font-size:13.5px;line-height:1.5}
+.form .consent input{flex:none;width:18px;height:18px;margin-top:2px;accent-color:var(--teal);padding:0}
+.form input,.form select,.form textarea{font:500 16px var(--sans);color:#fff;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:15px 16px;width:100%}
+.form textarea{min-height:110px;resize:vertical;line-height:1.5}
+.form input:focus,.form select:focus,.form textarea:focus{outline:none;border-color:var(--teal-2);box-shadow:0 0 0 4px rgba(94,234,212,.15)}
+.form select option{background:var(--deep)}
+.form .opt{font-size:12.5px;color:var(--dim)}
+.form .send{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:18px;align-items:center}
+.msgok{font-size:15px}
+footer{border-top:1px solid var(--line);padding:36px 0;color:var(--dim);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:center}
+@media (max-width:900px){.row,.row.rev{grid-template-columns:1fr;gap:34px}.row.rev .copy{order:0}.facts{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.form{grid-template-columns:1fr}.facts{grid-template-columns:1fr}.hero{padding-top:60px}.feat{padding:64px 0}.nav .btn{padding:10px 14px}}
+</style>
+</head>
+<body>
+<header class="nav"><div class="wrap">
+<a class="logo" href="/">gestion<b>n</b>arte</a>
+<a class="btn btn-p" href="#demo">Pedir demo</a>
+</div></header>
+
+<main>
+<section class="hero"><div class="wrap">
+<span class="kicker">Para programas Integrales</span>
+<h1>De la acogida al contrato. <em>Y de ahí, a la justificación.</em></h1>
+<p class="lead">Gestionnarte es la plataforma para entidades con programas de inserción sociolaboral cofinanciados, como los del Fondo Social Europeo Plus. Cada programa es un proyecto completo, con su equipo, su canal, sus reglas y su cuadro de mando.</p>
+<div class="ctas"><a class="btn btn-p" href="#demo">Pedir una demo con mi programa</a><a class="btn btn-g" href="#como">Ver cómo funciona</a></div>
+<div class="facts">
+<div class="fact"><b>Equipos separados</b><span>Técnicos, supervisión y coordinación, cada uno con sus permisos y su sede.</span></div>
+<div class="fact"><b>Cómputo de contratos</b><span>Régimen general, agrario y jornada parcial, con contratos encadenados.</span></div>
+<div class="fact"><b>Canal propio</b><span>Un WhatsApp para el programa, distinto del de formación.</span></div>
+<div class="fact"><b>Módulos a medida</b><span>Integrales funciona solo, con su propia formación, o junto al módulo de Formación.</span></div>
+</div>
+<div class="shot"><img src="/img/int-panel.webp" width="1400" height="810" alt="Panel del programa con objetivos de atención, formación e inserción por territorio (datos ficticios)"></div>
+</div></section>
+
+<section class="feat" id="como"><div class="wrap row">
+<div class="copy">
+<span class="kicker">El participante</span>
+<h2>Cada persona, <em>su expediente completo.</em></h2>
+<p>El participante es el centro del expediente: acogida, atención, formación, inserción, liquidación y justificación, con su ciclo de baja, archivo y reactivación.</p>
+<ul><li>Itinerario con las horas de cada actuación</li><li>Formación, incentivos e inserción en la misma ficha</li><li>Todo el equipo ve lo mismo, cada uno con sus permisos</li></ul>
+</div>
+<div class="shot"><img src="/img/int-ficha.webp" width="1400" height="843" loading="lazy" alt="Ficha de participante con su itinerario y horas (datos ficticios)"></div>
+</div></section>
+
+<section class="feat"><div class="wrap row rev">
+<div class="copy">
+<span class="kicker">Documentación por lotes</span>
+<h2>Escaneas el montón. <em>El Motor IA lo ordena.</em></h2>
+<p>Los documentos firmados se escanean por lotes. El Motor IA reconoce cada uno, lo asigna a su participante y lo archiva en su carpeta en la nube. Lo que no tiene claro va a una cola de revisión.</p>
+<ul><li>Cola de revisión para lo dudoso</li><li>Lista de documentos pendientes por participante</li><li>Archivo ordenado por programa y persona</li></ul>
+</div>
+<div class="shot"><img src="/img/int-documentos.webp" width="1400" height="1069" loading="lazy" alt="Revisión de documentos reconocidos por el Motor IA (datos ficticios)"></div>
+</div></section>
+
+<section class="feat"><div class="wrap row">
+<div class="copy">
+<span class="kicker">Visor de auditoría</span>
+<h2>Antes de justificar, <em>todo cuadra.</em></h2>
+<p>El visor compara el expediente de cada participante con lo registrado en la plataforma oficial de la administración y señala las diferencias, con su responsable, para corregirlas a tiempo.</p>
+<ul><li>Expediente y plataforma oficial, lado a lado</li><li>Incidencias asignadas a cada técnico</li><li>Coordinación entre sedes</li></ul>
+</div>
+<div class="shot"><img src="/img/int-auditoria.webp" width="1400" height="875" loading="lazy" alt="Visor de auditoría que compara expediente y plataforma oficial (datos ficticios)"></div>
+</div></section>
+
+<section class="final" id="demo"><div class="wrap">
+<h2>Te lo enseñamos <em>con tu programa.</em></h2>
+<p class="lead">Cuéntanos cómo es vuestro programa y preparamos la demo con un caso parecido al vuestro. Te escribimos en un día laborable.</p>
+<form class="form" id="form" novalidate>
+<input type="hidden" name="campana" value="integrales">
+<label for="f-nombre">Nombre<input id="f-nombre" name="nombre" autocomplete="name" required></label>
+<label for="f-centro">Entidad<input id="f-centro" name="centro" autocomplete="organization" required></label>
+<label for="f-email">Correo electrónico<input id="f-email" name="email" type="email" autocomplete="email" required></label>
+<label for="f-tel">Teléfono<input id="f-tel" name="telefono" type="tel" autocomplete="tel"></label>
+<label for="f-cargo">Cargo<input id="f-cargo" name="cargo" autocomplete="organization-title" placeholder="Coordinación, dirección, técnico…"></label>
+<label for="f-tipo">Tipo de entidad
+<select id="f-tipo" name="tipo"><option>Entidad del tercer sector</option><option>Centro de formación</option><option>Otro</option></select>
+</label>
+<label for="f-prov">Provincia
+<select id="f-prov" name="provincia"><option value="">Elige una provincia</option><option>A Coruña</option><option>Álava</option><option>Albacete</option><option>Alicante</option><option>Almería</option><option>Asturias</option><option>Ávila</option><option>Badajoz</option><option>Barcelona</option><option>Bizkaia</option><option>Burgos</option><option>Cáceres</option><option>Cádiz</option><option>Cantabria</option><option>Castellón</option><option>Ceuta</option><option>Ciudad Real</option><option>Córdoba</option><option>Cuenca</option><option>Gipuzkoa</option><option>Girona</option><option>Granada</option><option>Guadalajara</option><option>Huelva</option><option>Huesca</option><option>Illes Balears</option><option>Jaén</option><option>La Rioja</option><option>Las Palmas</option><option>León</option><option>Lleida</option><option>Lugo</option><option>Madrid</option><option>Málaga</option><option>Melilla</option><option>Murcia</option><option>Navarra</option><option>Ourense</option><option>Palencia</option><option>Pontevedra</option><option>Salamanca</option><option>Santa Cruz de Tenerife</option><option>Segovia</option><option>Sevilla</option><option>Soria</option><option>Tarragona</option><option>Teruel</option><option>Toledo</option><option>Valencia</option><option>Valladolid</option><option>Zamora</option><option>Zaragoza</option></select>
+</label>
+<label for="f-sedes">Territorios del programa
+<select id="f-sedes" name="sedes"><option value="">Elige una opción</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5 o más</option></select>
+</label>
+<label for="f-vol">Participantes previstos
+<select id="f-vol" name="volumen"><option value="">Elige una opción</option><option>Menos de 100</option><option>100 a 300</option><option>300 a 600</option><option>Más de 600</option></select>
+</label>
+<label for="f-equipo">Personas en el equipo técnico
+<select id="f-equipo" name="equipo"><option value="">Elige una opción</option><option>1 a 3</option><option>4 a 8</option><option>9 a 15</option><option>Más de 15</option></select>
+</label>
+<label for="f-prog">Programa que gestionáis<input id="f-prog" name="programa" placeholder="Nombre o convocatoria del programa"></label>
+<label for="f-plazo">¿Cuándo os gustaría empezar?
+<select id="f-plazo" name="plazo"><option value="">Elige una opción</option><option>Lo antes posible</option><option>En 1 a 3 meses</option><option>En más de 3 meses</option><option>Solo quiero informarme</option></select>
+</label>
+<label class="full" for="f-msg">¿Qué os gustaría resolver?<textarea id="f-msg" name="mensaje" maxlength="1500" placeholder="Cómo lleváis hoy los expedientes, qué os cuesta más a la hora de justificar…"></textarea></label>
+<p class="opt" style="grid-column:1/-1;margin:0">Solo son obligatorios el nombre, la entidad y el correo. El resto nos ayuda a preparar la demo con vuestro caso.</p>
+<label class="full consent" for="f-ok"><span><input id="f-ok" name="consentimiento" type="checkbox" required> Acepto que Talento Global use estos datos solo para contactarme sobre la demostración de Gestionnarte. Puedo pedir que se borren escribiendo a soporte@gestionnarte.com.</span></label>
+<input type="text" name="web" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+<div class="send"><button class="btn btn-p" type="submit">Solicitar demo</button><span class="msgok" id="formmsg" role="status"></span></div>
+</form>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+<a class="logo" href="/">gestion<b>n</b>arte</a>
+<span>Un producto de <b>Talento Global</b></span>
+<span>Servidores en Europa. Soporte en español. © 2026</span>
+</div></footer>
+
+<script>
+document.getElementById('form').addEventListener('submit', async e => {
+  e.preventDefault();
+  const f = e.target, msg = document.getElementById('formmsg'), btn = f.querySelector('button[type="submit"]');
+  if (!f.nombre.value.trim() || !f.centro.value.trim() || !/^\S+@\S+\.\S+$/.test(f.email.value)) { msg.style.color = 'var(--ora)'; msg.textContent = 'Completa nombre, entidad y un correo válido.'; return; }
+  if (!f.consentimiento.checked) { msg.style.color = 'var(--ora)'; msg.textContent = 'Marca la casilla de protección de datos para enviar la solicitud.'; return; }
+  btn.disabled = true; msg.style.color = 'var(--muted)'; msg.textContent = 'Enviando…';
+  const d = Object.fromEntries(new FormData(f)); d.consentimiento = true;
+  const q = new URLSearchParams(location.search);
+  ['utm_source', 'utm_medium', 'utm_campaign'].forEach(k => { if (q.get(k)) d[k] = q.get(k); });
+  if (!d.utm_campaign) d.utm_campaign = 'integrales';
+  try {
+    const r = await fetch('/api/demo', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(d) });
+    const j = await r.json().catch(() => ({}));
+    if (!r.ok || !j.ok) throw 0;
+    msg.style.color = 'var(--teal-2)'; msg.textContent = 'Solicitud enviada. Te escribimos en un día laborable para fijar la demo.'; f.reset();
+  } catch { msg.style.color = 'var(--ora)'; msg.textContent = 'No se pudo enviar. Escríbenos a soporte@gestionnarte.com.'; }
+  btn.disabled = false;
+});
+</script>
+</body>
+</html>

@@ -302,8 +302,16 @@ p{margin:0}
 .form label.full{grid-column:1/-1}
 .form .consent span{display:flex;gap:12px;align-items:flex-start;font-size:13.5px;line-height:1.5}
 .form .consent input{flex:none;width:18px;height:18px;margin-top:2px;accent-color:var(--teal);padding:0}
-.form input,.form select{font:500 16px var(--sans);color:#fff;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:15px 16px}
-.form input:focus,.form select:focus{outline:none;border-color:var(--teal-2);box-shadow:0 0 0 4px rgba(94,234,212,.15)}
+.form input,.form select,.form textarea{font:500 16px var(--sans);color:#fff;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:15px 16px}
+.form textarea{min-height:110px;resize:vertical;line-height:1.5}
+.form input:focus,.form select:focus,.form textarea:focus{outline:none;border-color:var(--teal-2);box-shadow:0 0 0 4px rgba(94,234,212,.15)}
+.form fieldset{grid-column:1/-1;border:0;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.form legend{font-size:14px;color:var(--muted);padding:0;margin-bottom:10px}
+.form .chips{display:flex;flex-wrap:wrap;gap:10px}
+.form .chips label{flex-direction:row;align-items:center;gap:10px;padding:11px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.04);color:#fff;font-size:14.5px;cursor:pointer}
+.form .chips label:has(input:checked){border-color:var(--teal-2);background:rgba(94,234,212,.12)}
+.form .chips input{width:16px;height:16px;margin:0;padding:0;accent-color:var(--teal)}
+.form .opt{font-size:12.5px;color:var(--dim)}
 .form select option{background:var(--deep)}
 .form .send{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:18px;align-items:center}
 .msgok{font-size:15px}
@@ -594,9 +602,28 @@ footer b{color:#fff}
 <label for="f-centro">Centro o entidad<input id="f-centro" name="centro" autocomplete="organization" required></label>
 <label for="f-email">Correo electrónico<input id="f-email" name="email" type="email" autocomplete="email" required></label>
 <label for="f-tel">Teléfono<input id="f-tel" name="telefono" type="tel" autocomplete="tel"></label>
-<label class="full" for="f-tipo">Tipo de organización
+<label for="f-cargo">Cargo<input id="f-cargo" name="cargo" autocomplete="organization-title" placeholder="Dirección, coordinación, técnico…"></label>
+<label for="f-tipo">Tipo de organización
 <select id="f-tipo" name="tipo"><option>Centro de formación profesional</option><option>Entidad del tercer sector</option><option>Academia privada</option><option>Otro</option></select>
 </label>
+<label for="f-prov">Provincia
+<select id="f-prov" name="provincia"><option value="">Elige una provincia</option><option>A Coruña</option><option>Álava</option><option>Albacete</option><option>Alicante</option><option>Almería</option><option>Asturias</option><option>Ávila</option><option>Badajoz</option><option>Barcelona</option><option>Bizkaia</option><option>Burgos</option><option>Cáceres</option><option>Cádiz</option><option>Cantabria</option><option>Castellón</option><option>Ceuta</option><option>Ciudad Real</option><option>Córdoba</option><option>Cuenca</option><option>Gipuzkoa</option><option>Girona</option><option>Granada</option><option>Guadalajara</option><option>Huelva</option><option>Huesca</option><option>Illes Balears</option><option>Jaén</option><option>La Rioja</option><option>Las Palmas</option><option>León</option><option>Lleida</option><option>Lugo</option><option>Madrid</option><option>Málaga</option><option>Melilla</option><option>Murcia</option><option>Navarra</option><option>Ourense</option><option>Palencia</option><option>Pontevedra</option><option>Salamanca</option><option>Santa Cruz de Tenerife</option><option>Segovia</option><option>Sevilla</option><option>Soria</option><option>Tarragona</option><option>Teruel</option><option>Toledo</option><option>Valencia</option><option>Valladolid</option><option>Zamora</option><option>Zaragoza</option></select>
+</label>
+<label for="f-sedes">Sedes o territorios
+<select id="f-sedes" name="sedes"><option value="">Elige una opción</option><option>1</option><option>2 o 3</option><option>4 o 5</option><option>Más de 5</option></select>
+</label>
+<label for="f-vol">Personas atendidas o alumnado al año
+<select id="f-vol" name="volumen"><option value="">Elige una opción</option><option>Menos de 100</option><option>100 a 500</option><option>500 a 2.000</option><option>Más de 2.000</option></select>
+</label>
+<label for="f-plazo">¿Cuándo os gustaría empezar?
+<select id="f-plazo" name="plazo"><option value="">Elige una opción</option><option>Lo antes posible</option><option>En 1 a 3 meses</option><option>En más de 3 meses</option><option>Solo quiero informarme</option></select>
+</label>
+<fieldset><legend>¿Qué te interesa? <span class="opt">(marca las que quieras)</span></legend><div class="chips"><label><input type="checkbox" name="interes" value="Formación para el empleo y FP">Formación para el empleo y FP</label><label><input type="checkbox" name="interes" value="Programas de empleo (Integrales)">Programas de empleo (Integrales)</label><label><input type="checkbox" name="interes" value="Captación y atención por WhatsApp">Captación y atención por WhatsApp</label><label><input type="checkbox" name="interes" value="Documentos con IA">Documentos con IA</label><label><input type="checkbox" name="interes" value="Formación privada y academias">Formación privada y academias</label><label><input type="checkbox" name="interes" value="Justificación de subvenciones">Justificación de subvenciones</label></div></fieldset>
+<label class="full" for="f-origen">¿Cómo nos has conocido?
+<select id="f-origen" name="origen"><option value="">Elige una opción</option><option>Recomendación</option><option>LinkedIn</option><option>Buscador</option><option>Jornada o evento</option><option>Otro</option></select>
+</label>
+<label class="full" for="f-msg">¿Algo que quieras contarnos?<textarea id="f-msg" name="mensaje" maxlength="1500" placeholder="Programas que gestionáis, herramientas que usáis hoy, qué os gustaría resolver…"></textarea></label>
+<p class="opt" style="grid-column:1/-1;margin:0">Solo son obligatorios el nombre, el centro o entidad y el correo. El resto nos ayuda a preparar una demo con tu caso.</p>
 <label class="full consent" for="f-ok"><span><input id="f-ok" name="consentimiento" type="checkbox" required> Acepto que Talento Global use estos datos solo para contactarme sobre la demostración de Gestionnarte. Puedo pedir que se borren escribiendo a soporte@gestionnarte.com.</span></label>
 <input type="text" name="web" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
 <div class="send"><button class="btn btn-p mag" type="submit">Solicitar demo</button><span class="msgok" id="formmsg" role="status"></span></div>
@@ -931,7 +958,8 @@ const f = e.target, msg = $('#formmsg'), btn = $('button[type="submit"]', f);
 if (!f.nombre.value.trim() || !f.centro.value.trim() || !/^\S+@\S+\.\S+$/.test(f.email.value)) { msg.style.color = 'var(--ora)'; msg.textContent = 'Completa nombre, centro y un correo válido.'; return; }
 if (!f.consentimiento.checked) { msg.style.color = 'var(--ora)'; msg.textContent = 'Marca la casilla de protección de datos para enviar la solicitud.'; return; }
 btn.disabled = true; msg.style.color = 'var(--muted)'; msg.textContent = 'Enviando…';
-const d = Object.fromEntries(new FormData(f)); d.consentimiento = true;
+const fd = new FormData(f), d = Object.fromEntries(fd); d.interes = fd.getAll('interes'); d.consentimiento = true;
+const q = new URLSearchParams(location.search); ['utm_source','utm_medium','utm_campaign'].forEach(k => { if (q.get(k)) d[k] = q.get(k); });
 try {
 const r = await fetch(DEMO_ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(d) });
 const j = await r.json().catch(() => ({}));
